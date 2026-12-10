@@ -104,8 +104,8 @@ node -v
 ### Step 1: Clone the project
 
 ```bash
-git clone https://github.com/prabal-chaurasia/Spotify_Backend.git
-cd Spotify_Backend
+git clone https://github.com/prabal-chaurasia/spotify-backend.git
+cd spotify-backend
 ```
 
 ### Step 2: Install all packages
