@@ -17,7 +17,8 @@ Built with **Node.js, Express 5, MongoDB (Mongoose 9), JWT Authentication and Im
 7. [API Endpoints](#-api-endpoints)
 8. [How to Test in Postman](#-how-to-test-in-postman)
 9. [Common Errors and Fixes](#-common-errors-and-fixes)
-10. [License](#-license)
+10. [Contributing](#-contributing)
+11. [License](#-license)
 
 ---
 
@@ -161,7 +162,7 @@ The API runs at **http://localhost:3000**
 ```json
 "scripts": {
   "start": "node server.js",
-  "dev": "nodemon server.js"
+  "dev": "npx nodemon server.js"
 }
 ```
 
@@ -310,7 +311,7 @@ Body type: **raw → JSON**
 
 `GET /api/music/`
 
-Returns all songs with artist details.
+Returns songs with artist details.
 
 #### 7. Get All Albums (User)
 
